@@ -4,5 +4,5 @@ def refund(order, reason):
     if reason == "damaged":
         return order["paid"]
     # 很少走到這裡的錯誤處理路徑
-    print("unknown reason: " + reasn)   # 打錯字：reasn
+    print("unknown reason: " + reason)   # 打錯字：reasn
     return 0
